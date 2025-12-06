@@ -1,0 +1,119 @@
+==========================================
+  TRENTON'S BLACKJACK TEST SUITE
+==========================================
+
+✓ PASS Deck Size
+✓ PASS Deck Uniqueness
+✓ PASS Deck Composition
+✓ PASS Shuffle Preserves Size
+✓ PASS Shuffle Preserves Cards
+✓ PASS Shuffle Changes Order
+✓ PASS Different Seeds Different Shuffle
+✓ PASS Same Seed Same Shuffle
+✓ PASS Basic Hand Value
+✓ PASS Face Card Value
+✓ PASS Ace as 11
+✓ PASS Ace as 1
+✓ PASS Multiple Aces
+✓ PASS Multiple Aces Adjustment
+✓ PASS Bust Hand
+✓ PASS Natural Blackjack
+✓ PASS Blackjack Ace+Ten
+✓ PASS Not Blackjack (3 cards)
+✓ PASS Not Blackjack (<21)
+✓ PASS Ace Value
+✓ PASS Number Card Value
+✓ PASS Jack Value
+✓ PASS Queen Value
+✓ PASS King Value
+✓ PASS Player Bust Detection
+✓ PASS Dealer Bust Detection
+✓ PASS Both Under 21
+✓ PASS Exactly 21 Not Bust
+✓ PASS Player Higher Wins
+✓ PASS Dealer Higher Wins
+✓ PASS Tie Same Value
+✓ PASS Both Blackjack Tie
+✓ PASS Player 21 Beats Lower
+✓ PASS Dealer 21 Beats Lower
+✓ PASS Regular Win Payout
+✓ PASS Regular Loss Payout
+✓ PASS Tie Payout
+✓ PASS Blackjack 1.5x Payout
+✓ PASS Blackjack Large Bet
+✓ PASS Deal Start Card Order
+✓ PASS Deal Start Remaining Deck
+✓ PASS Deal No Card Overlap
+✓ PASS Empty Hand
+✓ PASS Single Card
+✓ PASS Four Aces
+✓ PASS Maximum Non-Bust
+✓ PASS Minimum Bust
+✓ PASS Ace Saves From Bust
+✓ PASS Multiple Aces Prevent Bust
+✓ PASS Player Stands on 20
+✓ PASS Dealer Hits to 17+
+✓ PASS Dealer Stands on 17
+✓ PASS Player Bust Loses Immediately
+✓ PASS Soft Hand Bust
+✓ PASS Three Card Bust
+✓ PASS Four Card Bust
+✓ PASS Five Card Bust
+✓ PASS High Bust Value
+✓ PASS Bust By 1
+✓ PASS Bust By 10
+✓ PASS Player 22 vs Dealer 20
+✓ PASS Player 25 vs Dealer 17
+✓ PASS Dealer 22 vs Player 18
+✓ PASS Hand Value 12
+✓ PASS Hand Value 13
+✓ PASS Hand Value 14
+✓ PASS Hand Value 15
+✓ PASS Hand Value 16
+✓ PASS Hand Value 17
+✓ PASS Hand Value 18
+✓ PASS Hand Value 19
+✓ PASS Hand Value 20
+✓ PASS Soft 17
+✓ PASS Soft 18
+✓ PASS Soft 19
+✓ PASS Soft 20
+✓ PASS Hard vs Soft 17
+✓ PASS Three Card Soft Hand
+✓ PASS Tie at 17
+✓ PASS Tie at 18
+✓ PASS Tie at 19
+✓ PASS Tie at 20
+✓ PASS Tie at 21 (Non-Blackjack)
+✓ PASS Tie at Low Value
+✓ PASS Tie with Soft Hands
+✓ PASS Tie with Multiple Cards
+✓ PASS Player 21 vs Dealer 20
+✓ PASS Player 20 vs Dealer 19
+✓ PASS Player 19 vs Dealer 18
+✓ PASS Dealer 21 vs Player 20
+✓ PASS Dealer 20 vs Player 19
+✓ PASS Dealer 19 vs Player 18
+✓ PASS Player 21 vs Dealer 17
+✓ PASS Dealer 21 vs Player 17
+✓ PASS Player 18 vs Dealer 17
+✓ PASS Dealer 18 vs Player 17
+✓ PASS Ace Converts 11->1
+✓ PASS Double Ace Conversion
+✓ PASS Triple Ace Conversion
+✓ PASS Ace Stays Eleven
+✓ PASS Ace With Two Cards
+✓ PASS Ace With Three Cards
+✓ PASS Multiple Aces Low Cards
+✓ PASS Ace Flip Flop
+✓ PASS Soft Seventeen
+✓ PASS Ace Doesn't Save From Bust
+✓ PASS Small Bet Win
+✓ PASS Large Bet Win
+✓ PASS Small Bet Loss
+✓ PASS Blackjack Odd Bet
+
+==========================================
+RESULTS: 110/110 tests passed
+==========================================
+✓ ALL TESTS PASSED!
